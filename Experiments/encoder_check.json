@@ -1,0 +1,33 @@
+{
+  "encoder": "mobileclip:blt",
+  "device": "cpu",
+  "torch": "2.9.1+cu128",
+  "encoder_sha256": "a67804d1b0f07b8b9a20c1761ec0847f34660f5fa338ec70e8f3fce68ed95e54",
+  "prompts_sha256": "ce68ac140101b05b0bec675fc3ec420cb4f4fc664b739a9b87e8fc43e8510f0f",
+  "reference_sha256": "5a9dbdf8620039099d33645a14c5962e8122689253ff7888987efabd99eba9d5",
+  "names": [
+    "person",
+    "bike",
+    "car",
+    "motor",
+    "bus",
+    "truck",
+    "light",
+    "hydrant",
+    "sign",
+    "other vehicle"
+  ],
+  "cosine_to_original": [
+    1.0000001192092896,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0000001192092896,
+    1.0000001192092896,
+    0.9999999403953552,
+    1.0,
+    1.000000238418579
+  ],
+  "max_abs_error": 1.9371509552001953e-07
+}

@@ -1,0 +1,6 @@
+dataset,training,validation,images,text_bank,bank_sha256
+FLIR,10678,1135,Datasets/FLIR/split.csv,Datasets/FLIR/text_bank.json,5a9dbdf8620039099d33645a14c5962e8122689253ff7888987efabd99eba9d5
+M3FD,3360,840,Datasets/M3FD/split.csv,Datasets/M3FD/text_bank.json,0e4cf4f9e8f29c8533834ec6250d8ecba5f788bf0b5df092b44062fffeca5305
+LLVIP,12025,3463,Datasets/LLVIP/split.csv,Datasets/LLVIP/text_bank.json,41941ee069bbb00ae63abcd62bc22696225adad93e4e2705da5bc33d32acd499
+LSIFIR,3938,888,Datasets/LSIFIR/split.csv,Datasets/LSIFIR/text_bank.json,c6a74c9df6f827f0186b2a45f627ac13143f9daeb0a4dcfab411ef7de6377cd1
+DVTOD,1606,573,Datasets/DVTOD/split.csv,Datasets/DVTOD/text_bank.json,6412110f25b09d8d2fc34a465d18ae390bf6ed0410facebccbf968f6ff518156

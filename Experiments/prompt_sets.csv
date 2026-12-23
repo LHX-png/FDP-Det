@@ -1,0 +1,91 @@
+dataset,prompt_set,class_index,class_name,prompt_number,wording
+FLIR,original,0,person,1,a person in an infrared driving scene
+FLIR,original,0,person,2,a pedestrian observed by a thermal camera
+FLIR,original,0,person,3,a human road user in a thermal image
+FLIR,original,1,bike,1,a bicycle in an infrared driving scene
+FLIR,original,1,bike,2,a bike observed by a thermal camera
+FLIR,original,1,bike,3,a non-motorized two-wheel road user in a thermal image
+FLIR,original,2,car,1,a car in an infrared driving scene
+FLIR,original,2,car,2,a passenger car observed by a thermal camera
+FLIR,original,2,car,3,a compact road vehicle in a thermal image
+FLIR,original,3,motor,1,a motorcycle in an infrared driving scene
+FLIR,original,3,motor,2,a motorbike observed by a thermal camera
+FLIR,original,3,motor,3,a motorized two-wheel road user in a thermal image
+FLIR,original,4,bus,1,a bus in an infrared driving scene
+FLIR,original,4,bus,2,a passenger bus observed by a thermal camera
+FLIR,original,4,bus,3,a large public road vehicle in a thermal image
+FLIR,original,5,truck,1,a truck in an infrared driving scene
+FLIR,original,5,truck,2,a cargo truck observed by a thermal camera
+FLIR,original,5,truck,3,a heavy freight road vehicle in a thermal image
+FLIR,original,6,light,1,a traffic light in an infrared driving scene
+FLIR,original,6,light,2,a traffic signal observed by a thermal camera
+FLIR,original,6,light,3,a roadside traffic light in a thermal image
+FLIR,original,7,hydrant,1,a fire hydrant in an infrared driving scene
+FLIR,original,7,hydrant,2,a roadside hydrant observed by a thermal camera
+FLIR,original,7,hydrant,3,a fire hydrant in a thermal image
+FLIR,original,8,sign,1,a traffic sign in an infrared driving scene
+FLIR,original,8,sign,2,a street sign observed by a thermal camera
+FLIR,original,8,sign,3,a roadside sign in a thermal image
+FLIR,original,9,other vehicle,1,another vehicle in an infrared driving scene
+FLIR,original,9,other vehicle,2,an uncategorized road vehicle observed by a thermal camera
+FLIR,original,9,other vehicle,3,a road vehicle outside the named vehicle classes in a thermal image
+FLIR,A,0,person,1,a person seen in an infrared road scene
+FLIR,A,0,person,2,a pedestrian captured by a thermal camera
+FLIR,A,0,person,3,a human road user shown in a thermal image
+FLIR,A,1,bike,1,a bicycle seen in an infrared road scene
+FLIR,A,1,bike,2,a bike captured by a thermal camera
+FLIR,A,1,bike,3,a non-motorized two-wheel road user shown in a thermal image
+FLIR,A,2,car,1,a car seen in an infrared road scene
+FLIR,A,2,car,2,a passenger car captured by a thermal camera
+FLIR,A,2,car,3,a compact road vehicle shown in a thermal image
+FLIR,A,3,motor,1,a motorcycle seen in an infrared road scene
+FLIR,A,3,motor,2,a motorbike captured by a thermal camera
+FLIR,A,3,motor,3,a motorized two-wheel road user shown in a thermal image
+FLIR,A,4,bus,1,a bus seen in an infrared road scene
+FLIR,A,4,bus,2,a passenger bus captured by a thermal camera
+FLIR,A,4,bus,3,a large public road vehicle shown in a thermal image
+FLIR,A,5,truck,1,a truck seen in an infrared road scene
+FLIR,A,5,truck,2,a cargo truck captured by a thermal camera
+FLIR,A,5,truck,3,a heavy freight road vehicle shown in a thermal image
+FLIR,A,6,light,1,a traffic light seen in an infrared road scene
+FLIR,A,6,light,2,a traffic signal captured by a thermal camera
+FLIR,A,6,light,3,a roadside traffic light shown in a thermal image
+FLIR,A,7,hydrant,1,a fire hydrant seen in an infrared road scene
+FLIR,A,7,hydrant,2,a roadside hydrant captured by a thermal camera
+FLIR,A,7,hydrant,3,a fire hydrant shown in a thermal image
+FLIR,A,8,sign,1,a traffic sign seen in an infrared road scene
+FLIR,A,8,sign,2,a street sign captured by a thermal camera
+FLIR,A,8,sign,3,a roadside sign shown in a thermal image
+FLIR,A,9,other vehicle,1,another vehicle seen in an infrared road scene
+FLIR,A,9,other vehicle,2,an uncategorized road vehicle captured by a thermal camera
+FLIR,A,9,other vehicle,3,a road vehicle outside the named vehicle classes shown in a thermal image
+FLIR,B,0,person,1,an infrared driving scene showing a person
+FLIR,B,0,person,2,a thermal camera records a pedestrian
+FLIR,B,0,person,3,a thermal image shows a human road user
+FLIR,B,1,bike,1,an infrared driving scene showing a bicycle
+FLIR,B,1,bike,2,a thermal camera records a bike
+FLIR,B,1,bike,3,a thermal image shows a non-motorized two-wheel road user
+FLIR,B,2,car,1,an infrared driving scene showing a car
+FLIR,B,2,car,2,a thermal camera records a passenger car
+FLIR,B,2,car,3,a thermal image shows a compact road vehicle
+FLIR,B,3,motor,1,an infrared driving scene showing a motorcycle
+FLIR,B,3,motor,2,a thermal camera records a motorbike
+FLIR,B,3,motor,3,a thermal image shows a motorized two-wheel road user
+FLIR,B,4,bus,1,an infrared driving scene showing a bus
+FLIR,B,4,bus,2,a thermal camera records a passenger bus
+FLIR,B,4,bus,3,a thermal image shows a large public road vehicle
+FLIR,B,5,truck,1,an infrared driving scene showing a truck
+FLIR,B,5,truck,2,a thermal camera records a cargo truck
+FLIR,B,5,truck,3,a thermal image shows a heavy freight road vehicle
+FLIR,B,6,light,1,an infrared driving scene showing a traffic light
+FLIR,B,6,light,2,a thermal camera records a traffic signal
+FLIR,B,6,light,3,a thermal image shows a roadside traffic light
+FLIR,B,7,hydrant,1,an infrared driving scene showing a fire hydrant
+FLIR,B,7,hydrant,2,a thermal camera records a roadside hydrant
+FLIR,B,7,hydrant,3,a thermal image shows a fire hydrant
+FLIR,B,8,sign,1,an infrared driving scene showing a traffic sign
+FLIR,B,8,sign,2,a thermal camera records a street sign
+FLIR,B,8,sign,3,a thermal image shows a roadside sign
+FLIR,B,9,other vehicle,1,an infrared driving scene showing another vehicle
+FLIR,B,9,other vehicle,2,a thermal camera records an uncategorized road vehicle
+FLIR,B,9,other vehicle,3,a thermal image shows a road vehicle outside the named vehicle classes

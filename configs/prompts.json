@@ -1,0 +1,52 @@
+{
+  "person": [
+    "a person in an infrared driving scene",
+    "a pedestrian observed by a thermal camera",
+    "a human road user in a thermal image"
+  ],
+  "bike": [
+    "a bicycle in an infrared driving scene",
+    "a bike observed by a thermal camera",
+    "a non-motorized two-wheel road user in a thermal image"
+  ],
+  "car": [
+    "a car in an infrared driving scene",
+    "a passenger car observed by a thermal camera",
+    "a compact road vehicle in a thermal image"
+  ],
+  "motor": [
+    "a motorcycle in an infrared driving scene",
+    "a motorbike observed by a thermal camera",
+    "a motorized two-wheel road user in a thermal image"
+  ],
+  "bus": [
+    "a bus in an infrared driving scene",
+    "a passenger bus observed by a thermal camera",
+    "a large public road vehicle in a thermal image"
+  ],
+  "truck": [
+    "a truck in an infrared driving scene",
+    "a cargo truck observed by a thermal camera",
+    "a heavy freight road vehicle in a thermal image"
+  ],
+  "light": [
+    "a traffic light in an infrared driving scene",
+    "a traffic signal observed by a thermal camera",
+    "a roadside traffic light in a thermal image"
+  ],
+  "hydrant": [
+    "a fire hydrant in an infrared driving scene",
+    "a roadside hydrant observed by a thermal camera",
+    "a fire hydrant in a thermal image"
+  ],
+  "sign": [
+    "a traffic sign in an infrared driving scene",
+    "a street sign observed by a thermal camera",
+    "a roadside sign in a thermal image"
+  ],
+  "other vehicle": [
+    "another vehicle in an infrared driving scene",
+    "an uncategorized road vehicle observed by a thermal camera",
+    "a road vehicle outside the named vehicle classes in a thermal image"
+  ]
+}

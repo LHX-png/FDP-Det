@@ -1,0 +1,289 @@
+{
+  "status": "passed",
+  "torch_version": "2.9.1+cu128",
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 1,
+  "seed": 42,
+  "batch": 1,
+  "channels": 128,
+  "atol": 3e-06,
+  "rtol": 0,
+  "module_sha256": "b4b64d90c95db02173d6f1da473f5a002b27a489838039c1ac2167834a5f4333",
+  "weights": "Seeded HFSE initialization, no detector checkpoint",
+  "haar_round_trip_max_abs": 9.5367431640625e-07,
+  "packed_max_abs": 9.5367431640625e-07,
+  "hfse_forward_max_abs": 2.384185791015625e-07,
+  "cases": [
+    {
+      "input_hw": [
+        40,
+        40
+      ],
+      "output_hw": [
+        40,
+        40
+      ],
+      "levels": [
+        {
+          "input_hw": [
+            40,
+            40
+          ],
+          "padding_right_bottom": [
+            0,
+            0
+          ],
+          "subband_hw": [
+            20,
+            20
+          ],
+          "packed_max_abs": 7.152557373046875e-07,
+          "haar_round_trip_max_abs": 9.5367431640625e-07
+        },
+        {
+          "input_hw": [
+            20,
+            20
+          ],
+          "padding_right_bottom": [
+            0,
+            0
+          ],
+          "subband_hw": [
+            10,
+            10
+          ],
+          "packed_max_abs": 9.5367431640625e-07,
+          "haar_round_trip_max_abs": 7.152557373046875e-07
+        }
+      ],
+      "hfse_forward_max_abs": 2.384185791015625e-07
+    },
+    {
+      "input_hw": [
+        39,
+        40
+      ],
+      "output_hw": [
+        39,
+        40
+      ],
+      "levels": [
+        {
+          "input_hw": [
+            39,
+            40
+          ],
+          "padding_right_bottom": [
+            0,
+            1
+          ],
+          "subband_hw": [
+            20,
+            20
+          ],
+          "packed_max_abs": 7.152557373046875e-07,
+          "haar_round_trip_max_abs": 9.5367431640625e-07
+        },
+        {
+          "input_hw": [
+            20,
+            20
+          ],
+          "padding_right_bottom": [
+            0,
+            0
+          ],
+          "subband_hw": [
+            10,
+            10
+          ],
+          "packed_max_abs": 9.5367431640625e-07,
+          "haar_round_trip_max_abs": 7.152557373046875e-07
+        }
+      ],
+      "hfse_forward_max_abs": 2.384185791015625e-07
+    },
+    {
+      "input_hw": [
+        40,
+        41
+      ],
+      "output_hw": [
+        40,
+        41
+      ],
+      "levels": [
+        {
+          "input_hw": [
+            40,
+            41
+          ],
+          "padding_right_bottom": [
+            1,
+            0
+          ],
+          "subband_hw": [
+            20,
+            21
+          ],
+          "packed_max_abs": 7.152557373046875e-07,
+          "haar_round_trip_max_abs": 9.5367431640625e-07
+        },
+        {
+          "input_hw": [
+            20,
+            21
+          ],
+          "padding_right_bottom": [
+            1,
+            0
+          ],
+          "subband_hw": [
+            10,
+            11
+          ],
+          "packed_max_abs": 9.5367431640625e-07,
+          "haar_round_trip_max_abs": 7.152557373046875e-07
+        }
+      ],
+      "hfse_forward_max_abs": 2.384185791015625e-07
+    },
+    {
+      "input_hw": [
+        39,
+        41
+      ],
+      "output_hw": [
+        39,
+        41
+      ],
+      "levels": [
+        {
+          "input_hw": [
+            39,
+            41
+          ],
+          "padding_right_bottom": [
+            1,
+            1
+          ],
+          "subband_hw": [
+            20,
+            21
+          ],
+          "packed_max_abs": 7.152557373046875e-07,
+          "haar_round_trip_max_abs": 9.5367431640625e-07
+        },
+        {
+          "input_hw": [
+            20,
+            21
+          ],
+          "padding_right_bottom": [
+            1,
+            0
+          ],
+          "subband_hw": [
+            10,
+            11
+          ],
+          "packed_max_abs": 7.152557373046875e-07,
+          "haar_round_trip_max_abs": 9.5367431640625e-07
+        }
+      ],
+      "hfse_forward_max_abs": 2.384185791015625e-07
+    },
+    {
+      "input_hw": [
+        42,
+        42
+      ],
+      "output_hw": [
+        42,
+        42
+      ],
+      "levels": [
+        {
+          "input_hw": [
+            42,
+            42
+          ],
+          "padding_right_bottom": [
+            0,
+            0
+          ],
+          "subband_hw": [
+            21,
+            21
+          ],
+          "packed_max_abs": 9.5367431640625e-07,
+          "haar_round_trip_max_abs": 9.5367431640625e-07
+        },
+        {
+          "input_hw": [
+            21,
+            21
+          ],
+          "padding_right_bottom": [
+            1,
+            1
+          ],
+          "subband_hw": [
+            11,
+            11
+          ],
+          "packed_max_abs": 9.5367431640625e-07,
+          "haar_round_trip_max_abs": 9.5367431640625e-07
+        }
+      ],
+      "hfse_forward_max_abs": 2.384185791015625e-07
+    },
+    {
+      "input_hw": [
+        41,
+        43
+      ],
+      "output_hw": [
+        41,
+        43
+      ],
+      "levels": [
+        {
+          "input_hw": [
+            41,
+            43
+          ],
+          "padding_right_bottom": [
+            1,
+            1
+          ],
+          "subband_hw": [
+            21,
+            22
+          ],
+          "packed_max_abs": 7.152557373046875e-07,
+          "haar_round_trip_max_abs": 9.5367431640625e-07
+        },
+        {
+          "input_hw": [
+            21,
+            22
+          ],
+          "padding_right_bottom": [
+            0,
+            1
+          ],
+          "subband_hw": [
+            11,
+            11
+          ],
+          "packed_max_abs": 9.5367431640625e-07,
+          "haar_round_trip_max_abs": 7.152557373046875e-07
+        }
+      ],
+      "hfse_forward_max_abs": 2.384185791015625e-07
+    }
+  ]
+}

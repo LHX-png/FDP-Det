@@ -1,0 +1,4 @@
+box_area_fraction,original_boxes,selected_boxes,retained_percent
+below 1%,153868,76935,50.000649907713104
+1% to below 10%,18925,9460,49.98678996036988
+at least 10%,1013,508,50.14807502467917

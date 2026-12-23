@@ -1,0 +1,52 @@
+﻿metric,original,selected,retained_fraction
+class_0_person_images,8142,4071,0.5
+class_1_bike_images,3073,1537,0.5001627074520013
+class_2_car_images,9766,4883,0.5
+class_3_motor_images,743,372,0.5006729475100942
+class_4_bus_images,1282,641,0.5
+class_5_truck_images,707,354,0.5007072135785007
+class_6_light_images,3678,1839,0.5
+class_7_hydrant_images,1065,531,0.49859154929577465
+class_8_sign_images,6768,3384,0.5
+class_9_other vehicle_images,952,475,0.4989495798319328
+class_0_person_boxes,49984,24992,0.5
+class_1_bike_boxes,7204,3602,0.5
+class_2_car_boxes,73223,36612,0.5000068284555399
+class_3_motor_boxes,1115,557,0.49955156950672647
+class_4_bus_boxes,2213,1106,0.49977406235878896
+class_5_truck_boxes,828,414,0.5
+class_6_light_boxes,16103,8052,0.5000310501148855
+class_7_hydrant_boxes,1085,543,0.5004608294930876
+class_8_sign_boxes,20679,10339,0.4999758208810871
+class_9_other vehicle_boxes,1372,686,0.5
+class_0_person_relative_area_lt_1pct,46793,23397,0.5000106853589212
+class_0_person_relative_area_1_to_10pct,3070,1535,0.5
+class_0_person_relative_area_ge_10pct,121,60,0.49586776859504134
+class_1_bike_relative_area_lt_1pct,6356,3178,0.5
+class_1_bike_relative_area_1_to_10pct,837,418,0.4994026284348865
+class_1_bike_relative_area_ge_10pct,11,6,0.5454545454545454
+class_2_car_relative_area_lt_1pct,59380,29690,0.5
+class_2_car_relative_area_1_to_10pct,13174,6587,0.5
+class_2_car_relative_area_ge_10pct,669,335,0.5007473841554559
+class_3_motor_relative_area_lt_1pct,786,393,0.5
+class_3_motor_relative_area_1_to_10pct,285,142,0.4982456140350877
+class_3_motor_relative_area_ge_10pct,44,22,0.5
+class_4_bus_relative_area_lt_1pct,1475,737,0.49966101694915255
+class_4_bus_relative_area_1_to_10pct,655,327,0.49923664122137407
+class_4_bus_relative_area_ge_10pct,83,42,0.5060240963855421
+class_5_truck_relative_area_lt_1pct,544,272,0.5
+class_5_truck_relative_area_1_to_10pct,243,121,0.49794238683127573
+class_5_truck_relative_area_ge_10pct,41,21,0.5121951219512195
+class_6_light_relative_area_lt_1pct,16043,8022,0.5000311662407281
+class_6_light_relative_area_1_to_10pct,60,30,0.5
+class_6_light_relative_area_ge_10pct,0,0,
+class_7_hydrant_relative_area_lt_1pct,1081,541,0.5004625346901017
+class_7_hydrant_relative_area_1_to_10pct,4,2,0.5
+class_7_hydrant_relative_area_ge_10pct,0,0,
+class_8_sign_relative_area_lt_1pct,20434,10217,0.5
+class_8_sign_relative_area_1_to_10pct,245,122,0.49795918367346936
+class_8_sign_relative_area_ge_10pct,0,0,
+class_9_other vehicle_relative_area_lt_1pct,976,488,0.5
+class_9_other vehicle_relative_area_1_to_10pct,352,176,0.5
+class_9_other vehicle_relative_area_ge_10pct,44,22,0.5
+background_images,264,132,0.5

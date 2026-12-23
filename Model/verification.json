@@ -1,0 +1,148 @@
+{
+  "reference": "Original detector tensor fingerprints",
+  "device": "cpu",
+  "dtype": "float32",
+  "export_sha256": "e5b8f154ab8d6e5ea546715103ccc1dd2e881324f850b95b34af2fddb6513de9",
+  "validation_frame": "video-JhYLiFCieHQHaY8o7-frame-003951-uws36Yo9w4KHBn3yE.jpg",
+  "tensor_comparisons": 18,
+  "exact_matches": true,
+  "tensors": {
+    "synthetic_layer7": {
+      "shape": [
+        1,
+        128,
+        40,
+        40
+      ],
+      "sha256": "fa1a8dea9b56b8a177760e001efb151ceef139c552459e02600e12fa40e0694d"
+    },
+    "synthetic_layer16": {
+      "shape": [
+        1,
+        128,
+        80,
+        80
+      ],
+      "sha256": "d857bb5b057d6d6290fd0ac6dc96f580d3223e3421411fe4d92ed65b51dffbe1"
+    },
+    "synthetic_decoded": {
+      "shape": [
+        1,
+        14,
+        8400
+      ],
+      "sha256": "1dbc3f0d084e85f580c214f728f0938a67919443c75cc01d6fde351a7a2c1589"
+    },
+    "synthetic_raw_0": {
+      "shape": [
+        1,
+        74,
+        80,
+        80
+      ],
+      "sha256": "26e016a342501812057c543f9d07e2a5d1801a5308d3813795fa9df27e738486"
+    },
+    "synthetic_raw_1": {
+      "shape": [
+        1,
+        74,
+        40,
+        40
+      ],
+      "sha256": "d9ce9c112a8453c0585c990887658be608b0469ad29b1aa8809c6d2864c3bf51"
+    },
+    "synthetic_raw_2": {
+      "shape": [
+        1,
+        74,
+        20,
+        20
+      ],
+      "sha256": "8ebd76df83d9c788feb343034edc840de0669f363ef34d29499c899de16d01f1"
+    },
+    "flir_val_layer7": {
+      "shape": [
+        1,
+        128,
+        40,
+        40
+      ],
+      "sha256": "69672ccbfa20e8d81907cc697795d4fbf2a60473e33c5f3957ba958d5f1ec1c2"
+    },
+    "flir_val_layer16": {
+      "shape": [
+        1,
+        128,
+        80,
+        80
+      ],
+      "sha256": "2cd3bb69c590db9529fa50936787f14f8a1b861065d70ffcf20d084db4458f37"
+    },
+    "flir_val_decoded": {
+      "shape": [
+        1,
+        14,
+        8400
+      ],
+      "sha256": "93fd6f7d6b1b5585bf25f83c414f5f1cef0a11f855a2a2984623626d40d7359c"
+    },
+    "flir_val_raw_0": {
+      "shape": [
+        1,
+        74,
+        80,
+        80
+      ],
+      "sha256": "862b95a45ac1203ca32df170b9aa86888989b3e3f6bc81e61db1347514c76373"
+    },
+    "flir_val_raw_1": {
+      "shape": [
+        1,
+        74,
+        40,
+        40
+      ],
+      "sha256": "e4a644e86bf05a8ea2d9b39107bf05ccbff938c6e8d9ea162b9e77bc989465e4"
+    },
+    "flir_val_raw_2": {
+      "shape": [
+        1,
+        74,
+        20,
+        20
+      ],
+      "sha256": "e0498943d6fec315e72291ee2a10772400e681dde143ab2e4c534e71347d6012"
+    },
+    "detection_loss": {
+      "shape": [
+        3
+      ],
+      "sha256": "ed07e638d9c7c8835eb750781f1e525ef0aea773d51265e55307ccbf17b17856"
+    },
+    "loss_components": {
+      "shape": [
+        3
+      ],
+      "sha256": "fb50531ae170299e7b735d109adb332e1e5e65b49ddcafde34f0bab0e497f85a"
+    },
+    "gradient_model.7.gain": {
+      "shape": [],
+      "sha256": "e8b1345178245a338edadda4689edc4d939370abf0fd4542bad069e32ef25659"
+    },
+    "gradient_model.16.residual_gain": {
+      "shape": [],
+      "sha256": "cd27cc08c1dae84fe3034c8f6e750c23c084ad7659714a069dfca5a601ee4940"
+    },
+    "gradient_model.25.score_gain": {
+      "shape": [],
+      "sha256": "c6fd5a09e3374fb408599de4845a4e7150062e2776ef1995590559b2346441f1"
+    },
+    "gradient_model.25.text_projection.weight": {
+      "shape": [
+        64,
+        512
+      ],
+      "sha256": "3ea184d464075dcb8b471c493893edcaa48617ae9561397e2e6d2bfd41dbdac3"
+    }
+  }
+}
